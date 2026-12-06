@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>ぷにボードBeta.1.0.0 - 妖怪ウォッチぷにぷに 攻略・スケジュール共有</title>
+  <title>ぷにボードBata1.1.33 - 妖怪ウォッチぷにぷに 攻略・スケジュール共有</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Font Awesome Icons -->
@@ -352,7 +352,7 @@
         <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-tr from-red-500 via-amber-400 to-sky-500 text-white shadow-lg mb-3">
           <i class="fa-solid fa-ghost text-3xl"></i>
         </div>
-        <h1 class="text-2xl font-black tracking-tight text-slate-800">ぷにボードBeta.1.0.0</h1>
+        <h1 class="text-2xl font-black tracking-tight text-slate-800">ぷにボードBata1.1.33</h1>
         <p class="text-xs sm:text-sm text-slate-500 mt-1">フレンドコード＆パスワードで簡単ログイン</p>
       </div>
 
@@ -465,7 +465,7 @@
           </div>
           <div class="min-w-0">
             <span class="font-black text-base sm:text-lg text-slate-800 tracking-tight truncate block leading-tight">
-              ぷにボードBeta.1.0.0
+              ぷにボードBata1.1.33
             </span>
             <span id="header-event-badge" class="text-[10px] font-extrabold text-indigo-600 block leading-none">
               元気イベント開催中
@@ -727,12 +727,12 @@
       <!-- ==================== タブ4: ともだち ==================== -->
       <div id="view-friends" class="hidden space-y-4">
         <!-- 上段：友達を検索 & 友達申請受信ボックス（横並び2カラム） -->
-        <div class="grid grid-cols-2 gap-2.5 sm:gap-4 items-stretch">
+        <div class="grid grid-cols-2 gap-2 sm:gap-4 items-stretch">
           <!-- 1. 友達を検索 -->
-          <section class="min-w-0 bg-white rounded-3xl shadow-sm border border-slate-200/80 p-3.5 sm:p-5 flex flex-col">
-            <h2 class="text-xs sm:text-base font-black text-slate-800 flex items-center gap-1.5 mb-2.5">
+          <section class="min-w-0 bg-white rounded-3xl shadow-sm border border-slate-200/80 p-3 sm:p-5 flex flex-col">
+            <h2 class="text-[11px] sm:text-base font-black text-slate-800 flex items-center gap-1 sm:gap-1.5 mb-2.5 min-w-0">
               <i class="fa-solid fa-magnifying-glass text-sky-500 shrink-0"></i>
-              <span class="truncate">友達を検索</span>
+              <span class="whitespace-nowrap truncate">友達を検索</span>
             </h2>
 
             <div class="flex gap-1.5">
@@ -740,7 +740,7 @@
                 placeholder="コード・名前"
                 class="min-w-0 flex-1 px-2.5 sm:px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs sm:text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-sky-500 focus:bg-white transition" />
               <button type="button" onclick="renderFriendSearchResults()"
-                class="px-2.5 sm:px-3.5 py-2 bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-xs rounded-xl shadow-sm transition shrink-0">
+                class="px-2.5 sm:px-3.5 py-2 bg-sky-600 hover:bg-sky-700 text-white font-extrabold text-xs rounded-xl shadow-sm transition whitespace-nowrap shrink-0">
                 検索
               </button>
             </div>
@@ -749,13 +749,13 @@
           </section>
 
           <!-- 2. 友達申請受信ボックス -->
-          <section class="min-w-0 bg-white rounded-3xl shadow-sm border border-slate-200/80 p-3.5 sm:p-5 flex flex-col">
+          <section class="min-w-0 bg-white rounded-3xl shadow-sm border border-slate-200/80 p-3 sm:p-5 flex flex-col">
             <div class="flex items-center justify-between gap-1 mb-2.5">
-              <h2 class="text-xs sm:text-base font-black text-slate-800 flex items-center gap-1.5 min-w-0">
+              <h2 class="text-[10.5px] sm:text-base font-black text-slate-800 flex items-center gap-1 sm:gap-1.5 min-w-0">
                 <i class="fa-solid fa-inbox text-amber-500 shrink-0"></i>
-                <span class="truncate">友達申請受信ボックス</span>
+                <span class="whitespace-nowrap truncate">友達申請受信ボックス</span>
               </h2>
-              <span id="friend-req-count-badge" class="bg-rose-500 text-white text-[10px] sm:text-xs font-extrabold px-2 py-0.5 rounded-full shrink-0">0件</span>
+              <span id="friend-req-count-badge" class="bg-rose-500 text-white text-[9px] sm:text-xs font-extrabold px-1.5 sm:px-2 py-0.5 rounded-full whitespace-nowrap shrink-0">0件</span>
             </div>
 
             <div id="friend-requests-list" class="space-y-2 flex-1"></div>
@@ -4879,15 +4879,15 @@
 
         let actionHtml = '';
         if (isAlreadyFriend) {
-          actionHtml = `<span class="text-[10px] sm:text-xs font-extrabold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-1 rounded-lg shrink-0">ともだち済</span>`;
+          actionHtml = `<span class="text-[10px] sm:text-xs font-extrabold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-1 rounded-lg whitespace-nowrap shrink-0">ともだち済</span>`;
         } else if (receivedPending) {
           actionHtml = `<button type="button" onclick="acceptFriendRequest('${receivedPending.id}', '${p.friendCode}')"
-            class="px-2 py-1 bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-[10px] sm:text-xs rounded-lg shadow-sm transition shrink-0">承認する</button>`;
+            class="px-2 py-1 bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-[10px] sm:text-xs rounded-lg shadow-sm transition whitespace-nowrap shrink-0">承認する</button>`;
         } else if (sentPending) {
-          actionHtml = `<span class="text-[10px] sm:text-xs font-bold text-slate-400 bg-slate-100 px-2 py-1 rounded-lg shrink-0">申請中</span>`;
+          actionHtml = `<span class="text-[10px] sm:text-xs font-bold text-slate-400 bg-slate-100 px-2 py-1 rounded-lg whitespace-nowrap shrink-0">申請中</span>`;
         } else {
           actionHtml = `<button type="button" onclick="sendFriendRequest('${p.friendCode}')"
-            class="px-2 py-1 bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-[10px] sm:text-xs rounded-lg shadow-sm transition shrink-0">申請</button>`;
+            class="px-2 py-1 bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-[10px] sm:text-xs rounded-lg shadow-sm transition whitespace-nowrap shrink-0">申請</button>`;
         }
 
         return `
